@@ -1,8 +1,8 @@
 class Jumpcall < Formula
   desc "Jump to your live video call from the macOS menu bar or a hotkey"
   homepage "https://github.com/joncode/jumpcall"
-  url "https://github.com/joncode/jumpcall/archive/refs/tags/v0.4.14.tar.gz"
-  sha256 "546e46a45701501c86b663f475488c6a5d486cd102a178e64ab53d64b71cd6b0"
+  url "https://github.com/joncode/jumpcall/archive/refs/tags/v0.4.15.tar.gz"
+  sha256 "117a39dfb02c53cc5eabe94c61d792e27a62e1b00d6bcd1b6dff428664a34727"
   license "MIT"
   head "https://github.com/joncode/jumpcall.git", branch: "main"
 
